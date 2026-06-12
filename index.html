@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Favourite Personn💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Quicksand',sans-serif;
+}
+
+body{
+background:#fffaf5;
+overflow-x:hidden;
+color:#5e4b4b;
+}
+
+.page{
+display:none;
+min-height:100vh;
+padding:30px;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+animation:fade .8s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-size:3rem;
+color:#ff6fa5;
+margin-bottom:20px;
+}
+
+h2{
+color:#ff6fa5;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.2rem;
+line-height:1.8;
+max-width:700px;
+}
+
+button{
+background:#ff9fbd;
+color:white;
+border:none;
+padding:15px 25px;
+border-radius:30px;
+cursor:pointer;
+font-size:1rem;
+margin-top:20px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+background:#ff7faa;
+}
+
+input{
+padding:15px;
+border-radius:20px;
+border:none;
+margin-top:20px;
+font-size:1rem;
+text-align:center;
+}
+
+.floating-heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 10s linear infinite;
+opacity:.7;
+z-index:-1;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(-110vh);
+}
+}
+
+.big-heart{
+font-size:90px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.15);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<!-- PAGE 1 -->
+
+<div class="page active" id="page1">
+
+<h1>My Favourite Personn💖</h1>
+
+<p>
+Hiiiiii my loveee 🥹💖<br><br>
+
+I am really excited to spend more and more years with youuu 🫶✨<br><br>
+
+Soooo... I made a tiny little surprise for you 😚💕<br><br>
+
+Wanna seeee? 🎁💖
+</p>
+
+<button onclick="showPage('page2')">
+Yesss 💖
+</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="page2">
+
+<h1>🥹💖</h1>
+
+<p>
+Do you wanna see the surprise I made for you? 😚✨
+</p>
+
+<button onclick="showPage('pagePassword')">
+YES 💖
+</button>
+
+<button onclick="showNoMessage()">
+NO 😭
+</button>
+
+<p id="noText" style="margin-top:20px;"></p>
+
+</div>
+
+<!-- PASSWORD PAGE -->
+
+<div class="page" id="pagePassword">
+
+<h1>🔐</h1>
+
+<p>
+Only my favourite person knows this password 😚💕
+</p>
+
+<input
+type="password"
+id="passwordInput"
+placeholder="Enter Password"
+/>
+
+<button onclick="checkPassword()">
+Unlock Surprise ✨
+</button>
+
+<p id="passwordError"></p>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="page3">
+
+<div class="big-heart">💖</div>
+
+<h1>Happy 2 Years My Love</h1>
+
+<p>
+
+I have loved you since day 1 🥹💕
+
+<br><br>
+
+And today is day 730 ✨
+
+<br><br>
+
+Thank you for being my favourite person, my comfort place and my happiest part of every day 💖
+
+<br><br>
+
+I love youuuu and I will always be yourss 🫶🥹
+
+</p>
+
+<button onclick="showPage('page4')">
+💌 Letter For You
+</button>
+
+</div>
+
+<!-- PAGE 4 LETTER -->
+
+<div class="page" id="page4">
+
+<h1>💌 Letter For You</h1>
+
+<div style="
+max-width:800px;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+text-align:left;
+">
+
+<p>
+
+Happy two years! 🎉💖
+
+<br><br>
+
+It’s hard to believe that two whole years have passed since we started this journey together. These past two years have been filled with so many memories, conversations, laughter, and moments that I will always cherish.
+
+<br><br>
+
+Thank you for being such an important part of my life. Thank you for the way you make me smile, listening to me when I need someone to talk to, and for being there. Your support and care mean more to me than words can fully express.
+
+<br><br>
+
+You have taught me so much about patience, trust, understanding, and caring for someone deeply. Because of you, I have laughed harder, smiled more often, and created memories that I will treasure forever.
+
+<br><br>
+
+You have become such an important person in my life, and I honestly cannot imagine these last two years without you.
+
+<br><br>
+
+As we celebrate this milestone, I want you to know how grateful I am for every moment we have shared.
+
+<br><br>
+
+Thank you for accepting me for who I am, for supporting me and for standing by my side through everything.
+
+<br><br>
+
+Your presence has brought so much happiness into my life.
+
+<br><br>
+
+No matter what happens in the future, these two years will always hold a special place in my heart.
+
+<br><br>
+
+Thank you for being you, and thank you for making this journey so meaningful.
+
+💖
+
+</p>
+
+</div>
+
+<button onclick="showPage('page5')">
+Wanna know why I love youuu? 🥹💖
+</button>
+
+</div>
+
+<!-- PAGE 5 HEARTS -->
+
+<div class="page" id="page5">
+
+<h1>Reasons I Love You ❤️</h1>
+
+<p>
+Click the hearts one by one 😚💕
+</p>
+
+<div style="
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+">
+
+<button onclick="showReason(1)">❤️ 1</button>
+<button onclick="showReason(2)">❤️ 2</button>
+<button onclick="showReason(3)">❤️ 3</button>
+<button onclick="showReason(4)">❤️ 4</button>
+<button onclick="showReason(5)">❤️ 5</button>
+<button onclick="showReason(6)">❤️ 6</button>
+<button onclick="showReason(7)">❤️ 7</button>
+<button onclick="showReason(8)">❤️ 8</button>
+<button onclick="showReason(9)">❤️ 9</button>
+<button onclick="showPage('page6')">❤️ 10</button>
+
+</div>
+
+<div id="reasonBox"
+style="
+margin-top:40px;
+font-size:1.3rem;
+font-weight:bold;
+max-width:700px;
+">
+</div>
+
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page" id="page6">
+
+<h1>💯 The Remaining 90 Reasons</h1>
+
+<p>
+Because 10 hearts were not enough 😚💖
+</p>
+
+<div style="
+max-width:850px;
+margin-top:30px;
+background:white;
+padding:25px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+text-align:left;
+max-height:70vh;
+overflow-y:auto;
+">
+
+<p>
+
+11. You care deeply about the people you love ❤️<br><br>
+
+12. You make me feel appreciated ❤️<br><br>
+
+13. You remember little things about me ❤️<br><br>
+
+14. You make me laugh when I'm sad ❤️<br><br>
+
+15. You are patient with me ❤️<br><br>
+
+16. You encourage me to be my best self ❤️<br><br>
+
+17. You make me feel important ❤️<br><br>
+
+18. You always try your best ❤️<br><br>
+
+19. You have a beautiful heart ❤️<br><br>
+
+20. You are thoughtful ❤️<br><br>
+
+21. You never fail to brighten my day ❤️<br><br>
+
+22. You make me feel loved ❤️<br><br>
+
+23. You respect me ❤️<br><br>
+
+24. You accept me for who I am ❤️<br><br>
+
+25. You are honest with me ❤️<br><br>
+
+26. You inspire me ❤️<br><br>
+
+27. You make me feel understood ❤️<br><br>
+
+28. You celebrate my achievements ❤️<br><br>
+
+29. You stay by my side during difficult times ❤️<br><br>
+
+30. You make me feel comfortable being myself ❤️<br><br>
+
+31. You have an amazing personality ❤️<br><br>
+
+32. You are caring ❤️<br><br>
+
+33. You are sweet ❤️<br><br>
+
+34. You are strong ❤️<br><br>
+
+35. You always make time for me ❤️<br><br>
+
+36. You know how to cheer me up ❤️<br><br>
+
+37. You make me feel special ❤️<br><br>
+
+38. You respect my feelings ❤️<br><br>
+
+39. You are one of my favorite people ❤️<br><br>
+
+40. You make me look forward to every day ❤️<br><br>
+
+41. You are always worth talking to ❤️<br><br>
+
+42. You make life more exciting ❤️<br><br>
+
+43. You are my safe place ❤️<br><br>
+
+44. You never stop encouraging me ❤️<br><br>
+
+45. You have a wonderful smile ❤️<br><br>
+
+46. You are genuinely kind ❤️<br><br>
+
+47. You care about my happiness ❤️<br><br>
+
+48. You make me feel lucky ❤️<br><br>
+
+49. You bring peace into my life ❤️<br><br>
+
+50. You make me laugh at the silliest things ❤️<br><br>
+
+51. You know how to calm me down ❤️<br><br>
+
+52. You make me feel valued ❤️<br><br>
+
+53. You always try to understand my perspective ❤️<br><br>
+
+54. You make every conversation memorable ❤️<br><br>
+
+55. You are always there when I need you ❤️<br><br>
+
+56. You make me feel confident ❤️<br><br>
+
+57. You inspire me to grow ❤️<br><br>
+
+58. You make me want to be a better person ❤️<br><br>
+
+59. You bring out the best in me ❤️<br><br>
+
+60. You are one of the most genuine people I know ❤️<br><br>
+
+61. You make me feel seen ❤️<br><br>
+
+62. You appreciate the little things ❤️<br><br>
+
+63. You make every memory sweeter ❤️<br><br>
+
+64. You make me feel at home ❤️<br><br>
+
+65. You are incredibly supportive ❤️<br><br>
+
+66. You always know how to make me smile ❤️<br><br>
+
+67. You make my worries feel smaller ❤️<br><br>
+
+68. You make me feel loved even on hard days ❤️<br><br>
+
+69. You are always yourself ❤️<br><br>
+
+70. You make my heart happy ❤️<br><br>
+
+71. You are thoughtful in everything you do ❤️<br><br>
+
+72. You respect my dreams and goals ❤️<br><br>
+
+73. You never stop caring ❤️<br><br>
+
+74. You are someone I can trust ❤️<br><br>
+
+75. You always make me feel welcome ❤️<br><br>
+
+76. You make every day brighter ❤️<br><br>
+
+77. You bring so much joy into my life ❤️<br><br>
+
+78. You make me feel important ❤️<br><br>
+
+79. You are my favorite person to talk to ❤️<br><br>
+
+80. You are patient when I overthink ❤️<br><br>
+
+81. You make me laugh until my stomach hurts ❤️<br><br>
+
+82. You are always willing to help ❤️<br><br>
+
+83. You make me feel understood without explaining everything ❤️<br><br>
+
+84. You make even simple moments memorable ❤️<br><br>
+
+85. You care about my feelings ❤️<br><br>
+
+86. You have a beautiful soul ❤️<br><br>
+
+87. You make me feel lucky to know you ❤️<br><br>
+
+88. You always know how to make me smile ❤️<br><br>
+
+89. You make my life better just by being in it ❤️<br><br>
+
+90. You are one of the best things that ever happened to me ❤️<br><br>
+
+91. You make me feel appreciated ❤️<br><br>
+
+92. You encourage me when I doubt myself ❤️<br><br>
+
+93. You make every memory worth cherishing ❤️<br><br>
+
+94. You are always worth choosing ❤️<br><br>
+
+95. You make me feel loved every day ❤️<br><br>
+
+96. You make my world brighter ❤️<br><br>
+
+97. You make me happy in ways you don't even realize ❤️<br><br>
+
+98. You are you and that's more than enough ❤️<br><br>
+
+99. Because every day with you feels special ❤️<br><br>
+
+100. Because after all this time, I still find new reasons to love you every single day ❤️✨
+
+</p>
+
+</div>
+
+<button onclick="showPage('page7')">
+Next Surprise 🎁
+</button>
+
+</div>
+<!-- PAGE 7 -->
+
+<div class="page" id="page7">
+
+<h1>🎵 A Song For You</h1>
+
+<p>
+
+Gaane nahi sunta na 😤💕
+
+<br><br>
+
+But I will tell you a song that reminds me of you 🥹💖
+
+<br><br>
+
+Every lyric...
+
+<br><br>
+
+Literally every lyric defines my love for youuu 🫶✨
+
+</p>
+
+<a href="https://youtu.be/NQMkpQIVG28?si=4UhfvHfMVgu2Ob8Q" target="_blank">
+<button>
+🎧 Listen
+</button>
+</a>
+
+<br>
+
+<button onclick="showPage('page8')">
+Sun liya? 😚 Next Surprise
+</button>
+
+</div>
+
+<!-- PAGE 8 -->
+
+<div class="page" id="page8">
+
+<h1>📩 Open When Letters</h1>
+
+<p>
+Open whichever one you need 💖
+</p>
+
+<button onclick="toggleLetter('sad')">
+📩 Open When You're Sad
+</button>
+
+<div id="sad" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+My Love,
+
+<br><br>
+
+If you're reading this, I'm guessing today feels a little heavier than usual.
+
+<br><br>
+
+I wish I could be there right now to give you a hug.
+
+<br><br>
+
+Bad days happen, but they don't last forever.
+
+<br><br>
+
+You are loved, appreciated, and cared for more than you know.
+
+<br><br>
+
+❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('miss')">
+📩 Open When You Miss Me
+</button>
+
+<div id="miss" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+Hi Love,
+
+<br><br>
+
+So, you miss me? 😚
+
+<br><br>
+
+Good, because I miss you too.
+
+<br><br>
+
+No matter where we are, you're always in my thoughts.
+
+<br><br>
+
+I love you, I'm thinking about you, and I can't wait to see you again.
+
+<br><br>
+
+❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('motivation')">
+📩 Open When You Need Motivation
+</button>
+
+<div id="motivation" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+My Strong Boy,
+
+<br><br>
+
+You are capable of so much more than you realize.
+
+<br><br>
+
+I believe in you completely.
+
+<br><br>
+
+Keep going.
+
+<br><br>
+
+You've got this ❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('angry')">
+📩 Open When You're Angry
+</button>
+
+<div id="angry" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+Hey Love,
+
+<br><br>
+
+Take a moment.
+
+<br><br>
+
+Don't let anger make decisions for you.
+
+<br><br>
+
+One bad moment doesn't erase all the good things around you.
+
+<br><br>
+
+Love you ❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('lonely')">
+📩 Open When You Feel Lonely
+</button>
+
+<div id="lonely" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+My Love,
+
+<br><br>
+
+You are never truly alone.
+
+<br><br>
+
+A piece of my heart is always with you.
+
+<br><br>
+
+You matter.
+
+<br><br>
+
+You are loved ❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('sleep')">
+📩 Open When You Can't Sleep
+</button>
+
+<div id="sleep" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+Hi Sleepyhead 🌙✨
+
+<br><br>
+
+Don't worry about tomorrow right now.
+
+<br><br>
+
+Your only job is to rest.
+
+<br><br>
+
+Sweet dreams my love ❤️
+
+</p>
+
+</div>
+
+<button onclick="toggleLetter('happy')">
+📩 Open When You're Happy
+</button>
+
+<div id="happy" style="display:none;margin-top:20px;max-width:800px;">
+
+<p>
+
+My Love,
+
+<br><br>
+
+I'm so proud of you 💖
+
+<br><br>
+
+Enjoy this moment.
+
+<br><br>
+
+You earned it.
+
+<br><br>
+
+❤️ Your Biggest Fan ❤️
+
+</p>
+
+</div>
+
+<br><br>
+
+<button onclick="showPage('page9')">
+Next Surprise 🎁
+</button>
+
+</div>
+<!-- PAGE 9 -->
+
+<div class="page" id="page9">
+
+<h1>🥹💖</h1>
+
+<p>
+
+I know I didn't do something very grand...
+
+<br><br>
+
+But I wanted to make something from my heart for you ✨
+
+<br><br>
+
+Something you can come back to whenever you miss me 💕
+
+<br><br>
+
+Thank you for these beautiful 2 years 🫶
+
+<br><br>
+
+Thank you for staying.
+
+<br><br>
+
+Thank you for loving me.
+
+<br><br>
+
+And thank you for being my favourite person. 💖
+
+</p>
+
+<button onclick="showPage('page10')">
+Final Message 💌
+</button>
+
+</div>
+
+<!-- PAGE 10 -->
+
+<div class="page" id="page10">
+
+<h1 style="font-size:4rem;">
+I LOVE YOUUUUU ❤️
+</h1>
+
+<p>
+
+More than words can explain 🥹
+
+<br><br>
+
+More than distance can change 💕
+
+<br><br>
+
+More than time can count ✨
+
+<br><br>
+
+Happy 2 Yearsss My Favourite Personnn 💖
+
+</p>
+
+<div style="font-size:100px;margin-top:20px;">
+❤️
+</div>
+
+<button onclick="showPage('page11')">
+One Last Thing 👉👈
+</button>
+
+</div>
+
+<!-- PAGE 11 -->
+
+<div class="page" id="page11">
+
+<h1>🌸 Forever & Always 🌸</h1>
+
+<p>
+
+No matter where life takes us...
+
+<br><br>
+
+No matter how many years pass...
+
+<br><br>
+
+You will always be one of the most special people in my life 💖
+
+<br><br>
+
+And if I had to choose again...
+
+<br><br>
+
+I would still choose you ✨
+
+<br><br>
+
+Again.
+
+<br><br>
+
+And again.
+
+<br><br>
+
+And again. 🥹❤️
+
+</p>
+
+<div style="font-size:120px;">
+💖
+</div>
+
+</div>
+
+<script>
+
+function showPage(pageId){
+
+document.querySelectorAll('.page').forEach(page=>{
+page.classList.remove('active');
+});
+
+document.getElementById(pageId).classList.add('active');
+
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+
+}
+
+function showNoMessage(){
+
+document.getElementById("noText").innerHTML=
+"🥺 Don't wanna see something I made with love? 💔<br><br> No worriesss 😚💕<br><br> I still love youuuu infinitely ♾️❤️";
+
+}
+
+function checkPassword(){
+
+let pass=document.getElementById("passwordInput").value;
+
+if(pass==="180624"){
+
+showPage("page3");
+
+}else{
+
+document.getElementById("passwordError").innerHTML=
+"Wrong password 😭💔";
+
+}
+
+}
+
+const reasons={
+
+1:"You make me smile without even trying ❤️",
+2:"You always know how to make my day better ❤️",
+3:"Your laugh is one of my favorite sounds ❤️",
+4:"You make me feel safe ❤️",
+5:"You listen to me when I need someone ❤️",
+6:"You support my dreams ❤️",
+7:"You believe in me ❤️",
+8:"You understand me ❤️",
+9:"You make ordinary moments special ❤️"
+
+};
+
+function showReason(num){
+
+document.getElementById("reasonBox").innerHTML=
+reasons[num];
+
+}
+
+function toggleLetter(id){
+
+let letter=document.getElementById(id);
+
+if(letter.style.display==="none"){
+
+letter.style.display="block";
+
+}else{
+
+letter.style.display="none";
+
+}
+
+}
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.className="floating-heart";
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(6+Math.random()*8)+"s";
+
+heart.style.fontSize=
+(15+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
